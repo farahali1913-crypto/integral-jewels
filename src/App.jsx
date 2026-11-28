@@ -137,7 +137,7 @@ function App() {
       `${orderLines}\n\nTotal: ${money(cartTotal)}\n\n` +
       "Please confirm availability and delivery charges.";
 
-    const whatsappNumber = "92 309 7445457";
+    const whatsappNumber = "923097445457";
 
     if (!whatsappNumber) {
       alert("WhatsApp ordering will be available soon.");
