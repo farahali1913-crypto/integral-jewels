@@ -442,8 +442,15 @@ function App() {
         alt="Star Pendant Necklace in Golden Colour"
       />
     </div>
-  )}
-
+  )},
+{product.id === 22 && selectedColors[product.id] && (
+  <div className="choker-colour-preview">
+    <img
+      src="/images/earrings-colour-options.png"
+      alt="Multicolour Crystal Hoop Earrings colour options"
+    />
+  </div>
+)},
                     <button
                       className="add-cart-button"
                       onClick={() => addToCart(product)}
