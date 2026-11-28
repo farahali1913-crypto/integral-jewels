@@ -551,7 +551,7 @@ function App() {
 
             <a
               className="contact-whatsapp-button"
-              href="https://wa.me/+92 309 7445457"
+             href="https://wa.me/923097445457"
               target="_blank"
               rel="noopener noreferrer"
             >
